@@ -240,6 +240,7 @@ ul{
 ```
 
 ## Testing en Browsersupport
+> can i use
 <img width="1434" alt="Schermafbeelding 2024-04-02 om 03 28 19" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/05dfe199-370b-4b17-b599-c1c324712f88">
 
 <img width="1431" alt="Schermafbeelding 2024-04-02 om 03 28 36" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/0c472a62-f956-48c8-b655-2b3f730cac2c">
@@ -250,6 +251,13 @@ ul{
 
 <img width="1424" alt="Schermafbeelding 2024-04-02 om 03 31 14" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/4c0f3080-05a5-4e3d-b850-aee9ab21f25d">
 
+### Browser support
+Op safari wordt mijn stijling niet geondersteund:
+
+<img width="1440" alt="Schermafbeelding 2024-04-02 om 10 07 48" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/3cbdb4c4-1090-4184-8e4a-9823c9ca202d">
+
+Op chrome wel..? interessant
+<img width="1440" alt="Schermafbeelding 2024-04-02 om 10 08 02" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/96f3e6c0-a204-45a2-8cbc-3206b44faeee">
 
 
 
