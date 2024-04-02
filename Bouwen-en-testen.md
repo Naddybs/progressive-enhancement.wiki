@@ -28,8 +28,10 @@ Ik ben begonnen met het maken van een basisstructuur in de HTML. Dit omvatte het
 			</div>
 		</form>
 ```
+<img width="1428" alt="Schermafbeelding 2024-04-02 om 03 29 28" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/66f5b440-0551-4002-9efa-6d90a9cae28b">
 
-<img width="1434" alt="Schermafbeelding 2024-04-02 om 03 28 19" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/650d8708-24be-408d-8ecb-763c89d17276">
+<img width="1434" alt="Schermafbeelding 2024-04-02 om 03 30 10" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/28fbc628-78e7-480c-8f0b-c127bbcf681c">
+
 
 ### Presentatie Layer 2: CSS
 Vervolgens heb ik CSS toegevoegd om de radio buttons te verbergen en labels te gebruiken om visuele sterren weer te geven. Ik gebruikte de pseudo class ':hover;' om interactieve effecten toe te voegen, zodat sterren zouden veranderen van kleur wanneer eroverheen gehoverd werd. Ik gebruikte ook ':checked' om de geselecteerde ster en alle sterren ervoor een andere kleur te geven, wat een visuele feedback aan de gebruiker gaf over hun huidige beoordeling.
