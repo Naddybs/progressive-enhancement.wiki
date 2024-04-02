@@ -238,6 +238,8 @@ ul{
 				}
 			}
 ```
+
+## Testing en Browsersupport
 <img width="1434" alt="Schermafbeelding 2024-04-02 om 03 28 19" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/05dfe199-370b-4b17-b599-c1c324712f88">
 
 <img width="1431" alt="Schermafbeelding 2024-04-02 om 03 28 36" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/0c472a62-f956-48c8-b655-2b3f730cac2c">
