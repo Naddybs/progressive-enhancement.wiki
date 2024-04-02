@@ -1,1 +1,30 @@
+Ik ga stapsgewijs uitleggen hoe ik 3 componenten heb gemaakt met behulp van de principes van progressive enhancement. Voor elke component begon ik met het bouwen van een basis met HTML, zodat de core functionaliteit toegankelijk is voor iedereen, ongeacht hun apparaat of browser. Vervolgens voegde ik stijlen toe met CSS om de visuele presentatie te verbeteren.
+
 ## Component 1: Sterrenbeoordeling
+> content layer
+**Core functionaliteit:** Gebruikers zijn in staat om een beoordeling te geven van 1 tot 5 sterren.
+
+### Contentlayer: basis HTML (core functionaliteit)
+Ik ben begonnen met het maken van een basisstructuur in de HTML. Dit omvatte het maken van enkele radio buttons voor elke ster in de beoordeling. Elke radio button heb ik een unieke ID gegeven en een een gemeenschappelijke class om ze te groeperen. dit heeft ervoor gezorgd dat gebruikers een beoordeling konden selecteren, zonder css of javascript.
+
+```HTML
+<form method="post" class="rating-form">
+			<label for="star-rating"> Jouw beoordeling:</label>
+				<div class="star-rating">
+			 		 <input id="star1" name="rating" type="radio" value="1" class="star"/>
+			 		 <label for="star1" class="star">&#9734;</label>
+
+					 <input id="star2" name="rating" type="radio" value="2" class="star"/>
+			  		 <label for="star2" class="star">&#9734;</label>
+
+			 		 <input id="star3" name="rating" type="radio" value="3" class="star"/>
+			 		 <label for="star3" class="star">&#9734;</label>
+
+			  		 <input id="star4" name="rating" type="radio" value="4" class="star"/>
+			 		 <label for="star4" class="star">&#9734;</label>
+
+			 		 <input id="star5" name="rating" type="radio" value="5" class="star"/>
+			 		 <label for="star5" class="star">&#9734;</label>
+			</div>
+		</form>
+```
