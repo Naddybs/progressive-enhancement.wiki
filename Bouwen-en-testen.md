@@ -268,5 +268,11 @@ Op beide browsers (safari en chrome) worden alle elementen ondersteund
 
 <img width="1440" alt="Schermafbeelding 2024-04-02 om 10 10 01" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/0796617b-36d7-4c30-ac77-740269ac1e8d">
 
+**Carrousel**
+Chrome ondersteunt wel alle elementen
+<img width="1440" alt="Schermafbeelding 2024-04-02 om 10 11 35" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/035a8fc1-448e-457a-9f93-b8e3475fb458">
+
+Safari weer niet..
+<img width="1440" alt="Schermafbeelding 2024-04-02 om 10 11 19" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/07f2c78d-36f1-4fcf-9bfd-6a6fb5d9d12c">
 
 
