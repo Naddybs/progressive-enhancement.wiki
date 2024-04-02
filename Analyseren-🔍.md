@@ -10,6 +10,8 @@ Dit proces begint met het creëren van een goede basis, die iedereen kan gebruik
 
 2. ✨Gebruikerservaring✨: Het zorgt ook voor een betere ervaring voor gebruikers met geavanceerde browsers, zonder dat dit invloed heeft op andere gebruikers.
 
+***
+
 ## Wat zijn componenten?
 Componenten zijn delen van een website die herbruikbaar zijn, zoals bvb een knop of een menu. Elk component heeft een specifieke functie. Elk component heeft zijn eigen structuur (HTML), uiterlijk (CSS) en gedrag (Javascript). Ze werken onafhankelijk van de rest van je site.
 
