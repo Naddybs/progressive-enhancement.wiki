@@ -34,6 +34,36 @@ Ik ben begonnen met het maken van een basisstructuur in de HTML. Dit omvatte het
 ### Presentatie Layer 2: CSS
 Vervolgens heb ik CSS toegevoegd om de radio buttons te verbergen en labels te gebruiken om visuele sterren weer te geven. Ik gebruikte de pseudo class ':hover;' om interactieve effecten toe te voegen, zodat sterren zouden veranderen van kleur wanneer eroverheen gehoverd werd. Ik gebruikte ook ':checked' om de geselecteerde ster en alle sterren ervoor een andere kleur te geven, wat een visuele feedback aan de gebruiker gaf over hun huidige beoordeling.
 
+```CSS
+.rating-form {
+				display: flex;
+				flex-direction: column;
+			}
+			.star + label {
+				cursor: pointer;
+				font-size: 3em;
+				color: #66E5BF;
+			}
+			.star:checked + label {
+				color: #000000;
+			}
+			input[type="radio"] {
+				display: none;
+			}
+			.star + label:hover,
+			.star + label:hover ~ label,
+			.star:checked + label:hover,
+			.star:checked + label:hover ~ label,
+			.star + label:hover ~ .star:checked + label,
+			.star + label:hover ~ .star:checked ~ label {
+ 	   		   color: #090a09; /* Kleur van de hover sterren */
+			} 
+		.star:checked + label,
+		.star:checked ~ label {
+ 		color: #000000; /* Kleur van de geselecteerde sterren */
+		}
+```
+
 <img width="1434" alt="Schermafbeelding 2024-04-02 om 03 30 10" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/28fbc628-78e7-480c-8f0b-c127bbcf681c">
 
 ## Component 2: Veelgestelde vragen
@@ -42,18 +72,170 @@ Vervolgens heb ik CSS toegevoegd om de radio buttons te verbergen en labels te g
 Laag 1: HTML
 Gebruikt details en summary elementen om in- en uitklapbare vragen en antwoorden te creëren zonder JavaScript.
 
-Laag 2: CSSIk
-Ik heb vervolgens css stijlen toegevoegd voor de FAQ items, zoals achtergrondkleuren en tekststijlen, om ze visueel mooier te maken.
+```HTML
+<h1>Veelgestelde vragen</h1>
+		<ul>
+			<li>
+				<details closed>
+					<summary>Wat is frontend development?</summary>
+						<p>Wat is frontend development?
+						Een frontend developer ontwerpt en bouwt websites in HTML, CSS en JavaScript. Deze frontend talen leer je bij ons, je hebt dus geen voorkennis nodig.
+						</p>
+					</p>
+				</details>
+			</li>
+			<li>
+				<details closed>
+					<summary>Moet ik al kunnen coderen?</summary>
+					<p>
+						Nee, je hebt helemaal geen voorkennis nodig om te beginnen aan deze opleiding, 
+						we kunnen je alles leren! Als je wel al voorkennis hebt, is dat alleen maar goed, 
+						dan kunnen we je helpen je skills te verbeteren en te verdiepen in de stof.
+					</p>
+				</details>
+			</li>
+			<li>
+				<details closed>
+					<summary>Wat is een Associate Degree?</summary>
+					<p>
+					Een Associate degree-opleiding is een tweejarige hbo-opleiding op niveau 5. Een Ad slaat een brug tussen het mbo-4 (niveau 4) en een hbo-bachelor (niveau 6).
+					Met een Associate degree kies je voor een praktijkgerichte hbo-opleiding; je wordt opgeleid voor een beroep dat aansluit bij de praktijk. 
+					In dit geval word je opgeleid tot ‘frontend designer/developer' of kortweg ‘frontender’. 
+					Frontenders ontwerpen en maken interactieve, toegankelijke toepassingen voor het web. Frontenders werken binnen het gebied van software development, interactieontwerp en digitaal visueel ontwerp.
+					Na afronding van deze tweejarige hbo-opleiding, krijg je een wettelijk erkend hbo-diploma met de graad Associate degree. 
+					Met dit Ad-diploma kun je direct aan de slag in het werkveld of doorstromen naar de bacheloropleiding Communication and Multimedia Design (CMD).
+					</p>
+				</details>
+			</li>
+```
 
-CSS voor Stijl: Daarna stijlde ik de <details> en <summary> elementen met CSS om ze visueel aantrekkelijker te maken. Ik voegde kleuren, padding, en border styling toe om het gemakkelijker te maken voor gebruikers om de vragen van de antwoorden te onderscheiden. Ik gebruikte ook CSS om aan te geven wanneer een vraag was geopend door de achtergrondkleur te wijzigen.
+Laag 2: CSS
+Daarna stijlde ik de <details> en <summary> elementen met CSS om ze visueel aantrekkelijker te maken. Ik voegde kleuren, padding, en border styling toe om het gemakkelijker te maken voor gebruikers om de vragen van de antwoorden te onderscheiden. Ik gebruikte ook CSS om aan te geven wanneer een vraag was geopend door de achtergrondkleur te wijzigen.
+
+```CSS
+<style>
+		ul{
+			list-style-type: none;
+			& li{
+				margin-bottom: 1rem;
+				& details{
+					border: 3px solid #6211cd;
+					border-radius: 5px;
+					padding: 1rem;
+					background-color: #00ffd5;
+					min-width: 10em;
+					& summary{
+						font-weight: bold;
+						cursor: pointer;
+					}
+					& p{
+						margin-top: 1rem;
+					}
+				}
+			}
+		}
+		li details[open]{
+			background-color: #6211cd;
+			& summary{
+				color: #00ffd5;
+			}
+			& p{
+				color: #00ffd5;
+			}
+		}
+		li:nth-child(2) details[open]{
+			background-color:  hsl(153, 100%, 50%);
+			& summary{
+				color: #6211cd;
+			}
+			& p{
+				color: #6211cd;
+			}
+		}
+		li:nth-child(3) details[open]{
+			background-color: #fff01b;
+			& summary{
+				color: #6211cd;
+			}
+			& p{
+				color: hsl(244, 85%, 44%);
+			}
+		}
+		</style>
+```
 
 ## Component 3: Carrousel
 **Core Functionaliteit:** Een horizontaal scrollbare lijst van items.
 
 Laag 1: HTML
 Voor de carrousel startte ik met een simpele lijst ul van items li, waarbij elk item een deel van de content bevatte die ik wilde tonen. Dit zorgde ervoor dat alle gebruikers door de content konden bladeren, zelfs zonder CSS of JavaScript.
+```HTML
+<section class="carrousel">
+		<ul>
+			<li>
+				<blockquote>
+					“Websites leren bouwen, én 
+					praktijkervaring opdoen?”
+				</blockquote>
+			</li>
+			<li>
+				<blockquote>
+					“FDND is de enige HBO-opleiding voor 
+					Frontend Development in Nederland, in twee 
+					jaar stomen wij jou klaar voor het werkveld”
+				</blockquote>
+			</li>
+			<li>
+				<blockquote>
+					“In het studiomodel werken studenten onder 
+					begeleiding van coaches en experts uit het vakgebied 
+					aan praktijkgerichte opdrachten”
+				</blockquote>
+			</li>
+			<li>
+				<blockquote>
+					“Bij FDND leer je websites bouwen en andere 
+					belangrijke skills die jij in de praktijk toe kan passen”
+				</blockquote>
+			</li>
+			<li>
+				<blockquote>
+					“Een Associate degree-opleiding is een tweejarige 
+					hbo-opleiding op niveau 5”
+				</blockquote>
+			</li>
+		</ul>
+		<button>Vorige</button>
+		<button>Volgende</button>
+	</section>
+```
 
 Laag 2: CSS
 Ik gebruikte CSS om een horizontale scroll layout te creëren voor de carrousel. Dit deed ik door display: flex; op de <ul> toe te passen en overflow-x: scroll; zodat gebruikers konden scrollen door de items. Ik zorgde ook voor styling zoals achtergrondkleuren en padding om elk item te onderscheiden en de leesbaarheid te verbeteren.
 
-
+```CSS
+ul{
+				list-style-type: none;
+				display: flex;
+				overflow-x: scroll;
+				& li{
+					display: flex;
+					justify-content: center;
+					padding: 2em 5em;
+					background-color: aquamarine;
+					min-width: 100%;
+					height: 20em;
+					justify-content: center;
+				}
+				& li:nth-child(odd){
+					background-color: hsl(268, 91%, 61%);
+				}
+				& blockquote{
+					font-weight: 900;
+				    font-style: italic;
+					font-size: 2em;
+					font-family: 'Open Sans', sans-serif;
+					white-space: pre-line;
+				}
+			}
+```
