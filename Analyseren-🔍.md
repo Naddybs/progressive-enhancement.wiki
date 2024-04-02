@@ -24,5 +24,9 @@ De kern van componenten is de herbruikbaarheid. Je ontwerpt bvb 1x een knop, die
 Omdat componente dus onafhankelijk zijn kan je ze toevoegen, verwijderen of bewerken zonder dat dit echt invloed heeft op andere delen van je site. Het developen van websites maak je door het gebruiken van componenten efficienter. Je kan snel aanpassingen maken en zorgt voor consistentie.
 
 
+***
+
+### Core functionaliteit
+Core functionaliteit verwijst naar de basisfuncties die een applicatie moet bieden om zijn hoofddoel te bereiken. Zonder deze kernfuncties (core) kan je geen waardevolle gebruikerservaring aanbieden. `De kernfuncties zijn dus noodzakelijk voor het baissgebruik van je applicatie.`
 
 
