@@ -64,7 +64,6 @@ Vervolgens heb ik CSS toegevoegd om de radio buttons te verbergen en labels te g
 		}
 ```
 
-<img width="1434" alt="Schermafbeelding 2024-04-02 om 03 30 10" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/28fbc628-78e7-480c-8f0b-c127bbcf681c">
 
 ## Component 2: Veelgestelde vragen
 **Core Functionaliteit:** Toont een lijst van veelgestelde vragen die uitklappen om antwoorden te tonen wanneer erop geklikt wordt.
@@ -239,3 +238,17 @@ ul{
 				}
 			}
 ```
+<img width="1434" alt="Schermafbeelding 2024-04-02 om 03 28 19" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/05dfe199-370b-4b17-b599-c1c324712f88">
+
+<img width="1431" alt="Schermafbeelding 2024-04-02 om 03 28 36" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/0c472a62-f956-48c8-b655-2b3f730cac2c">
+
+<img width="1428" alt="Schermafbeelding 2024-04-02 om 03 29 28" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/127702f1-eb0d-4308-ae51-acb7489a31aa">
+
+<img width="1434" alt="Schermafbeelding 2024-04-02 om 03 30 10" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/d2c9d98c-b3ce-42d6-8c9a-8a1aac652796">
+
+<img width="1424" alt="Schermafbeelding 2024-04-02 om 03 31 14" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/4c0f3080-05a5-4e3d-b850-aee9ab21f25d">
+
+
+
+
+
