@@ -47,3 +47,10 @@ Ik heb eerst op windows getest, de versie weet ik niet meer maar het was een ver
 <img width="1440" alt="Schermafbeelding 2024-04-02 om 10 19 40" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/f6ff1d0d-e8e9-4369-9c19-550c81e80abd">
 
 <img width="1440" alt="Schermafbeelding 2024-04-02 om 10 19 48" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/552d5250-172b-4bb6-9c54-09996ac93d13">
+
+Daarna heb ik het getest op een huawei telefoon, de functionaliteit en visuele aspecten werken goed. Het is alleen best wel klein.
+<img width="1440" alt="Schermafbeelding 2024-04-02 om 10 25 56" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/ce692005-36b7-4601-acd9-e6ff64a48d1a">
+
+<img width="1440" alt="Schermafbeelding 2024-04-02 om 10 26 08" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/68b664ef-e7fb-4031-9fd2-ec91aaf2eb9a">
+
+<img width="1440" alt="Schermafbeelding 2024-04-02 om 10 26 20" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/988174e1-371b-472c-a0ea-08406c3a7d65">
