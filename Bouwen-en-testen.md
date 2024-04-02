@@ -40,11 +40,20 @@ Vervolgens heb ik CSS toegevoegd om de radio buttons te verbergen en labels te g
 **Core Functionaliteit:** Toont een lijst van veelgestelde vragen die uitklappen om antwoorden te tonen wanneer erop geklikt wordt.
 
 Laag 1: HTML
-Gebruikt <details> en <summary> elementen om in- en uitklapbare vragen en antwoorden te creëren zonder extra JavaScript.
+Gebruikt details en summary elementen om in- en uitklapbare vragen en antwoorden te creëren zonder JavaScript.
 
-Laag 2: CSS
-Voegt stijlen toe voor de FAQ-items, zoals achtergrondkleuren en tekststijlen, om ze visueel aantrekkelijker te maken.
-Basis HTML (Core Functionaliteit): Ik gebruikte het <details> en <summary> element om elke vraag en antwoord te structureren. Dit zorgde ervoor dat gebruikers de antwoorden op de vragen konden zien door op de samenvatting te klikken, zelfs zonder enige CSS of JavaScript.
+Laag 2: CSSIk
+Ik heb vervolgens css stijlen toegevoegd voor de FAQ items, zoals achtergrondkleuren en tekststijlen, om ze visueel mooier te maken.
 
 CSS voor Stijl: Daarna stijlde ik de <details> en <summary> elementen met CSS om ze visueel aantrekkelijker te maken. Ik voegde kleuren, padding, en border styling toe om het gemakkelijker te maken voor gebruikers om de vragen van de antwoorden te onderscheiden. Ik gebruikte ook CSS om aan te geven wanneer een vraag was geopend door de achtergrondkleur te wijzigen.
+
+## Component 3: Carrousel
+**Core Functionaliteit:** Een horizontaal scrollbare lijst van items.
+
+Laag 1: HTML
+Voor de carrousel startte ik met een simpele lijst ul van items li, waarbij elk item een deel van de content bevatte die ik wilde tonen. Dit zorgde ervoor dat alle gebruikers door de content konden bladeren, zelfs zonder CSS of JavaScript.
+
+Laag 2: CSS
+Ik gebruikte CSS om een horizontale scroll layout te creëren voor de carrousel. Dit deed ik door display: flex; op de <ul> toe te passen en overflow-x: scroll; zodat gebruikers konden scrollen door de items. Ik zorgde ook voor styling zoals achtergrondkleuren en padding om elk item te onderscheiden en de leesbaarheid te verbeteren.
+
 
