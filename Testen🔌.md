@@ -12,6 +12,7 @@
 
 ### Browser support
 
+**Ik heb eerst handmatig getest op chrome en safari op mijn laptop of er verschillen zijn in browsersupport, dit zijn de uitkomsten:**
 **Veelgestelde vragen**
 Op safari wordt mijn stijling niet geondersteund:
 
@@ -37,4 +38,12 @@ Safari weer niet..
 
 <img width="1440" alt="Schermafbeelding 2024-04-02 om 10 11 35" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/81df2bca-94c8-4d3b-8ab2-4476b7a2bbe7">
 
+### Browserstack
+Ik heb vervolgens de tool broswerstack gebruikt om op meerdere versies op verschillende soorten devices.
+Ik heb eerst op windows getest, de versie weet ik niet meer maar het was een verouderde versie van chrome.
 
+<img width="1440" alt="Schermafbeelding 2024-04-02 om 10 19 29" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/26a87511-065f-4d6a-9a68-25c7e2202ca2">
+
+<img width="1440" alt="Schermafbeelding 2024-04-02 om 10 19 40" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/f6ff1d0d-e8e9-4369-9c19-550c81e80abd">
+
+<img width="1440" alt="Schermafbeelding 2024-04-02 om 10 19 48" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/552d5250-172b-4bb6-9c54-09996ac93d13">
