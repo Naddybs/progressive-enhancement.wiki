@@ -30,10 +30,21 @@ Ik ben begonnen met het maken van een basisstructuur in de HTML. Dit omvatte het
 ```
 
 
-<img width="1434" alt="Schermafbeelding 2024-04-02 om 03 30 10" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/28fbc628-78e7-480c-8f0b-c127bbcf681c">
-
-<img width="1431" alt="Schermafbeelding 2024-04-02 om 03 28 36" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/18567087-e832-433d-aa92-d648b90ae372">
 
 ### Presentatie Layer 2: CSS
 Vervolgens heb ik CSS toegevoegd om de radio buttons te verbergen en labels te gebruiken om visuele sterren weer te geven. Ik gebruikte de pseudo class ':hover;' om interactieve effecten toe te voegen, zodat sterren zouden veranderen van kleur wanneer eroverheen gehoverd werd. Ik gebruikte ook ':checked' om de geselecteerde ster en alle sterren ervoor een andere kleur te geven, wat een visuele feedback aan de gebruiker gaf over hun huidige beoordeling.
+
+<img width="1434" alt="Schermafbeelding 2024-04-02 om 03 30 10" src="https://github.com/Naddybs/progressive-enhancement/assets/144009698/28fbc628-78e7-480c-8f0b-c127bbcf681c">
+
+## Component 2: Veelgestelde vragen
+**Core Functionaliteit:** Toont een lijst van veelgestelde vragen die uitklappen om antwoorden te tonen wanneer erop geklikt wordt.
+
+Laag 1: HTML
+Gebruikt <details> en <summary> elementen om in- en uitklapbare vragen en antwoorden te creëren zonder extra JavaScript.
+
+Laag 2: CSS
+Voegt stijlen toe voor de FAQ-items, zoals achtergrondkleuren en tekststijlen, om ze visueel aantrekkelijker te maken.
+Basis HTML (Core Functionaliteit): Ik gebruikte het <details> en <summary> element om elke vraag en antwoord te structureren. Dit zorgde ervoor dat gebruikers de antwoorden op de vragen konden zien door op de samenvatting te klikken, zelfs zonder enige CSS of JavaScript.
+
+CSS voor Stijl: Daarna stijlde ik de <details> en <summary> elementen met CSS om ze visueel aantrekkelijker te maken. Ik voegde kleuren, padding, en border styling toe om het gemakkelijker te maken voor gebruikers om de vragen van de antwoorden te onderscheiden. Ik gebruikte ook CSS om aan te geven wanneer een vraag was geopend door de achtergrondkleur te wijzigen.
 
