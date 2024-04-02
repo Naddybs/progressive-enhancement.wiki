@@ -1,9 +1,13 @@
 ##  Progressive enhancement en compponenten
 
+***
+
 # Wat is progressive enhancement?
 Progressive enhancement is een manier om webapplicaties te bouwen en designen, waarbij je toegankelijkheid wil bieden voor alle gebruikers. Het idee is dat alle gebruikers tenminste toegang kan krijgen tot de basis content en functionaliteit, en tegelijkertijd een verbeterde versie wordt geboden voor de gebruikers die toegang hebben tot geavanceerdere technologie (browser functies).
 
 Dit proces begint met het creëren van een goede basis, die iedereen kan gebruiken of zien (toegankelijkheid). Dat is meestal je HTML, vanuit je HTML bouw je verder met CSS voor de styling en kan je uiteindelijk ook functies/interacties toevoegen met JavaScript.
+
+***
 
 ###  Waarom progressive enhancement?
 1. ✨Toegankelijkheid✨: Het zorgt er voor dat de kerninhoud en functionaliteit toegankelijk is voor alle gebruikers, ongeacht het apparaat, browser of dergelijke dat zij gebruiken.
